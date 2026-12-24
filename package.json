@@ -21,7 +21,7 @@
   "devDependencies": {
     "@types/node": "^26.6.11",
     "esbuild": "^0.28.2",
-    "fast-check": "^4.11.0",
+    "fast-check": "^5.0.0",
     "third-party-notices": "^0.1.0",
     "typescript": "^7.0.2"
   }
